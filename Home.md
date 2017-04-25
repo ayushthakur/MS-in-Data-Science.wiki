@@ -1,6 +1,8 @@
 # Welcome to the MS-in-Data-Science wiki!
 
-## The course is divided into the following themes: 
+***
+
+## The curriculum is divided into the following themes: 
 > * Computer Science & Programming Fundamentals
 > * Mathematical and Statistical Thinking
 > * Machine Learning and Algorithmic Thinking
